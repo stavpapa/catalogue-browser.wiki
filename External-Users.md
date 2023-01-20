@@ -41,7 +41,8 @@ admin rights on your computer. In this case, try to install the software in anot
 
 _If the connection problem persists even if you are connected to the Internet then you will need to change the proxy parameters as explained [here](Proxy-Configuration)._
 
-_Note that the application shall always be launched from the _**.exe**_ file in order to allow the system to check for updates._
+_Note that the application shall always be launched from the **TSE.exe** file in order to allow the system to check for updates._
+You can add shortcut to your desktop in order to be able to directly access the tool.
 
 
 <p align="right">
