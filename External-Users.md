@@ -15,7 +15,7 @@ If you are an **external EFSA's user** follow the steps listed below for install
 4. The subfolder folder shall contain the following:
    * the _**config**_ folder,
    * the file named _**CatalogueBrowser.exe**_,
-   * a _**jre**_ or _**jre_x86**_ folder (depending on version).
+   * a _**jre_x86**_ or _**jre**_ folder (for the 32 and 64-bit version respectively).
 
 
 5. If you downloaded the 32-bit version, your main folder should contain two folders (“config” and “jre_x86”), as well as the CatalogueBrowser.exe file. 
